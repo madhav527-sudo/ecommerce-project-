@@ -1,0 +1,25 @@
+.footer {
+  background: var(--primary);
+  color: var(--secondary);
+  margin-top: 48px;
+  padding: 48px 0 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  padding-bottom: 32px;
+}
+
+.footer h3, .footer h4 { margin-bottom: 12px; }
+.footer a { display: block; color: var(--accent); margin-bottom: 8px; font-size: 14px; }
+.footer a:hover { color: var(--secondary); }
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding: 16px 0;
+  text-align: center;
+  font-size: 13px;
+  color: var(--accent);
+}

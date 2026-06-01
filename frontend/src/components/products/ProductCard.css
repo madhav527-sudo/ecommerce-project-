@@ -1,0 +1,85 @@
+.product-card {
+  background: var(--secondary);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--accent);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.card-image-wrap {
+  position: relative;
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--accent);
+}
+
+.card-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.product-card:hover .card-image-wrap img {
+  transform: scale(1.06);
+}
+
+.discount-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: var(--success);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.wishlist-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow);
+}
+
+.wishlist-btn.active { color: #e53935; }
+
+.card-body { padding: 12px; }
+
+.brand { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+
+.name {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 4px 0;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.rating { font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+.rating span:first-child { color: #f59e0b; font-weight: 600; }
+
+.prices { display: flex; align-items: baseline; gap: 8px; margin-bottom: 12px; }
+.current { font-size: 18px; font-weight: 700; }
+.original { font-size: 13px; color: var(--muted); text-decoration: line-through; }
+
+.card-actions { display: flex; gap: 8px; }
+.card-actions .btn { flex: 1; padding: 8px; font-size: 12px; }

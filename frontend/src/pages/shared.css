@@ -1,0 +1,194 @@
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.page-header select {
+  padding: 8px 12px;
+  border-radius: var(--radius);
+  border: 1px solid var(--accent);
+  background: var(--secondary);
+  color: var(--text);
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.cart-layout, .checkout-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 32px;
+  align-items: start;
+}
+
+.cart-item {
+  display: flex;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--accent);
+  align-items: center;
+}
+
+.cart-summary {
+  background: var(--secondary);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 20px;
+  position: sticky;
+  top: 80px;
+}
+
+.cart-summary .row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+.cart-summary .total { font-weight: 700; font-size: 18px; border-top: 1px solid var(--accent); margin-top: 8px; padding-top: 12px; }
+
+.coupon-row { display: flex; gap: 8px; margin-top: 12px; }
+.coupon-row input { flex: 1; padding: 8px; border: 1px solid var(--accent); border-radius: var(--radius); }
+
+.order-card {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  margin-bottom: 12px;
+  transition: box-shadow 0.2s;
+}
+
+.order-card:hover { box-shadow: var(--shadow); }
+
+.timeline {
+  display: flex;
+  justify-content: space-between;
+  margin: 32px 0;
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 12px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--accent);
+  z-index: 0;
+}
+
+.timeline-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  z-index: 1;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.timeline-step.done { color: var(--text); font-weight: 600; }
+.timeline-step .dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 3px solid var(--secondary);
+}
+
+.timeline-step.done .dot { background: var(--success); }
+
+.timeline-log { list-style: none; margin-top: 24px; }
+.timeline-log li { padding: 8px 0; border-bottom: 1px solid var(--accent); font-size: 14px; }
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.stat-card {
+  background: var(--secondary);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.stat-card span { display: block; font-size: 13px; color: var(--muted); }
+.stat-card strong { font-size: 24px; }
+
+.chart-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  height: 120px;
+  margin: 24px 0;
+}
+
+.bar-wrap { text-align: center; font-size: 11px; }
+.bar { width: 40px; background: var(--primary); border-radius: 4px 4px 0 0; min-height: 4px; }
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+.admin-table th, .admin-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--accent);
+}
+
+.profile-card {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 24px;
+  background: var(--secondary);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  margin: 24px 0;
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.profile-links { display: flex; flex-direction: column; gap: 12px; margin: 24px 0; }
+.profile-links a { padding: 12px; background: var(--accent); border-radius: var(--radius); }
+
+.address-card, .payment-option {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .cart-layout, .checkout-layout { grid-template-columns: 1fr; }
+  .timeline { flex-wrap: wrap; gap: 16px; }
+}

@@ -1,0 +1,38 @@
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: var(--bottom-nav-h);
+  background: var(--secondary);
+  border-top: 1px solid var(--accent);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 1000;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.bottom-nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-size: 10px;
+  color: var(--muted);
+  position: relative;
+}
+
+.bottom-nav a.active { color: var(--text); font-weight: 600; }
+
+.bottom-nav em {
+  position: absolute;
+  top: -4px;
+  right: -8px;
+  background: var(--btn);
+  color: var(--secondary);
+  font-size: 9px;
+  font-style: normal;
+  padding: 1px 5px;
+  border-radius: 8px;
+}

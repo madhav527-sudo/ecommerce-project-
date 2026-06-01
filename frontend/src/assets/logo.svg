@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none" aria-label="MadCart">
+  <!-- Shopping cart icon -->
+  <g transform="translate(0, 10)">
+    <path d="M4 4h4l2.5 12h11l3-9H9" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="11" cy="20" r="1.8" fill="#111111"/>
+    <circle cx="19" cy="20" r="1.8" fill="#111111"/>
+  </g>
+  <!-- MadCart wordmark with letter spacing -->
+  <text x="38" y="32" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="800" letter-spacing="0.06em" fill="#111111">MadCart</text>
+</svg>

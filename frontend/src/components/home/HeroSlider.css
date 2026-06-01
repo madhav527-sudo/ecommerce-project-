@@ -1,0 +1,57 @@
+.hero-slider {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 32px;
+  min-height: 320px;
+}
+
+.hero-slide {
+  display: block;
+  min-height: 320px;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 0.6s ease;
+}
+
+.hero-overlay {
+  min-height: 320px;
+  background: linear-gradient(90deg, rgba(17, 17, 17, 0.85) 0%, rgba(17, 17, 17, 0.3) 100%);
+  display: flex;
+  align-items: center;
+}
+
+.hero-content h1 {
+  font-size: clamp(28px, 5vw, 48px);
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.hero-content p {
+  color: var(--accent);
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.hero-dots {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.hero-dots button {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  padding: 0;
+}
+
+.hero-dots button.active { background: #fff; width: 24px; border-radius: 5px; }
+
+@media (max-width: 768px) {
+  .hero-slider, .hero-slide, .hero-overlay { min-height: 200px; }
+}
